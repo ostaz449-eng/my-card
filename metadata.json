@@ -1,0 +1,6 @@
+{
+  "name": "Social Cards Builder",
+  "description": "A dynamic social media profile card builder with smooth slider and editing capabilities.",
+  "requestFramePermissions": ["clipboard-write"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

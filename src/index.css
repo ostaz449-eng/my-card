@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: only light !important;
+}
+
+html, body {
+  color-scheme: only light !important;
+  background-color: #eef2f6 !important;
+  color: #1e293b !important;
+}
+
+* {
+  color-scheme: only light !important;
+}

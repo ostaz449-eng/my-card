@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "SettingsData": {
+      "title": "SettingsData",
+      "description": "App settings",
+      "type": "object",
+      "properties": {
+        "password": { "type": "string" },
+        "cardsStyle": { "type": "string" }
+      },
+      "required": ["cardsStyle"]
+    },
+    "ProfileCardData": {
+      "title": "ProfileCardData",
+      "description": "Information stored on a profile card",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "username": { "type": "string" },
+        "bio": { "type": "string" },
+        "followers": { "type": "string" },
+        "following": { "type": "string" },
+        "posts": { "type": "string" },
+        "coverPhoto": { "type": "string" },
+        "profilePhoto": { "type": "string" },
+        "followLink": { "type": "string" },
+        "isVerified": { "type": "boolean" },
+        "topIcon": { "type": "string" },
+        "bgType": { "type": "string" },
+        "bgColor": { "type": "string" },
+        "bgImage": { "type": "string" },
+        "bgOpacity": { "type": "number" }
+      },
+      "required": ["id", "name", "username", "bio", "followers", "following", "coverPhoto", "profilePhoto", "followLink", "isVerified"]
+    }
+  },
+  "firestore": {
+    "cards/{cardId}": {
+      "schema": "ProfileCardData",
+      "description": "Collection of all public user profile cards"
+    },
+    "app_settings/{settingId}": {
+      "schema": "SettingsData",
+      "description": "Global application settings"
+    }
+  }
+}
